@@ -1,0 +1,5 @@
+# Ignore any accidentally placed secrets
+*.env
+*secret*
+*credential*
+*token*

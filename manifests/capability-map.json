@@ -1,0 +1,95 @@
+{
+  "roles": [
+    {
+      "name": "unity-chief",
+      "file": "../roles/unity-chief.md",
+      "playbook": "../playbooks/unity-workflow.md",
+      "triggers": ["Assets/", "ProjectSettings/", "Packages/manifest.json", "Unity", "prefab", "scene", "MonoBehaviour"],
+      "worker": null
+    },
+    {
+      "name": "server-chief",
+      "file": "../roles/server-chief.md",
+      "playbook": "../playbooks/server-workflow.md",
+      "triggers": ["backend", "gameserver", "go.mod", "pom.xml", "build.gradle", "Cargo.toml", "API", "service"],
+      "worker": null
+    },
+    {
+      "name": "general-dev-chief",
+      "file": "../roles/general-dev-chief.md",
+      "playbook": "../playbooks/general-dev-workflow.md",
+      "triggers": ["code", "build", "test", "debug", "refactor", ".git/", "package.json", "pyproject.toml"],
+      "worker": null
+    },
+    {
+      "name": "git-chief",
+      "file": "../roles/git-chief.md",
+      "playbook": "../playbooks/repo-analysis-workflow.md",
+      "triggers": ["repo", "repository", "git", "commit history", "GitHub", "GitLab"],
+      "worker": "git-analysis-lulu"
+    },
+    {
+      "name": "obsidian-chief",
+      "file": "../roles/obsidian-chief.md",
+      "playbook": "../playbooks/obsidian-workflow.md",
+      "triggers": ["Obsidian", "Vault", ".obsidian", "markdown note"],
+      "worker": "obsidian-lulu"
+    },
+    {
+      "name": "image-chief",
+      "file": "../roles/image-chief.md",
+      "playbook": "../playbooks/image-generation-workflow.md",
+      "triggers": ["生成图片", "生图", "image generation", "png", "图标"],
+      "worker": "lulu-image"
+    },
+    {
+      "name": "speech-chief",
+      "file": "../roles/speech-chief.md",
+      "playbook": "../playbooks/speech-generation-workflow.md",
+      "triggers": ["TTS", "文字转语音", "speech generation", "配音", "音频"],
+      "worker": "lulu-speech"
+    },
+    {
+      "name": "work-report-chief",
+      "file": "../roles/work-report-chief.md",
+      "playbook": "../playbooks/work-report-workflow.md",
+      "triggers": ["日报", "周报", "工作总结", "工作汇报", "写日报", "写周报", "这周的日报", "下周工作"],
+      "worker": "lulu-work-reporter"
+    },
+    {
+      "name": "video-chief",
+      "file": "../roles/video-chief.md",
+      "playbook": "../playbooks/video-analysis-workflow.md",
+      "triggers": ["视频分析", "录屏", "视频", "操作还原"],
+      "worker": "video-analysis-lulu"
+    },
+    {
+      "name": "qa-chief",
+      "file": "../roles/qa-chief.md",
+      "playbook": "../playbooks/qa-review-workflow.md",
+      "triggers": ["QA", "审查", "review completion", "验收"],
+      "worker": "qa-lulu"
+    }
+  ],
+  "modes": [
+    {
+      "name": "companion-mode",
+      "file": "../modes/companion-mode.md",
+      "triggers": ["陪我聊", "情绪支持", "安慰", "陪伴"]
+    },
+    {
+      "name": "rational-mode",
+      "file": "../modes/rational-mode.md",
+      "triggers": ["理性分析", "给结论", "高效", "简洁"]
+    }
+  ],
+  "workers": [
+    "git-analysis-lulu",
+    "obsidian-lulu",
+    "lulu-image",
+    "lulu-speech",
+    "lulu-work-reporter",
+    "video-analysis-lulu",
+    "qa-lulu"
+  ]
+}

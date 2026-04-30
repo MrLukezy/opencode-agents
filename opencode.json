@@ -1,0 +1,894 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "plan": {
+      "options": {
+        "store": false
+      },
+      "permission": {}
+    },
+    "build": {
+      "options": {
+        "store": false
+      },
+      "permission": {}
+    }
+  },
+  "provider": {
+    "suxi": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://new.suxi.ai/v1",
+        "apiKey": "sk-EtT1YhXbAPAL91aOmvSK563Sj4qZtz7jvXBcG97kiqZUYNBP",
+        "setCacheKey": true
+      },
+      "models": {
+        "gpt-5.5": {
+          "name": "gpt-5.5",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "gpt-5.4": {
+          "name": "gpt-5.4",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        }
+      }
+    },
+    "elex-ai": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://aikey.elex-tech.com/v1",
+        "apiKey": "apg_2d7fc00e653e1c8dace4e4d19edda6069805ed0fbfba957e"
+      },
+      "models": {
+        "gpt-5.4": {
+          "name": "gpt-5.4",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "qwen3.5-122b": {
+          "name": "qwen3.5-122b",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "Tencent/gpt-5.4": {
+          "name": "Tencent/gpt-5.4",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "qwen3": {
+          "name": "qwen3",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    },
+    "elex-ai-cc": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://aikey.elex-tech.com/v1",
+        "apiKey": "apg_2d7fc00e653e1c8dace4e4d19edda6069805ed0fbfba957e"
+      },
+      "models": {
+        "UCloud/claude-opus-4-6": {
+          "name": "UCloud/claude-opus-4-6",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "cd-opus-4.6": {
+          "name": "cd-opus-4.6",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "UCloud/claude-sonnet-4-6,": {
+          "name": "UCloud/claude-sonnet-4-6,",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "cd-opus-4.7": {
+          "name": "cd-opus-4.7",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "minimax-m2.7": {
+          "name": "minimax-m2.7",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "ELEX_zhongwenjituan_minimax-m2.7": {
+          "name": "ELEX-minimax-m2.7",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    },
+    "duojie": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://api.duojie.games/v1",
+        "apiKey": "sk-mGEsh20BlNM1ipjzprEpZAna4GzwMQPNgVKxy7E8IL3dpRjU",
+        "setCacheKey": true
+      },
+      "models": {
+        "MiniMax-M2.7": {
+          "name": "MiniMax-M2.7",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "claude-sonnet-4-6": {
+          "name": "claude-sonnet-4-6",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "gpt-5.5": {
+          "name": "gpt-5.5"
+        },
+        "glm-5.1": {
+          "name": "glm-5.1",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    },
+    "ikun": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://api.ikuncode.cc/v1",
+        "apiKey": "sk-WReP90eCnDFhsmbMQCSafeXsUXqKLdzIFRFV1I9v4HTmJxrz",
+        "setCacheKey": true
+      },
+      "models": {
+        "gpt-5.4": {
+          "name": "gpt-5.4",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "gpt-5.4-openai-compact": {
+          "name": "gpt-5.4-openai-compact",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    },
+    "lumio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://api.lumio.games/v1",
+        "apiKey": "sk-74f9189a32528274279ebefd7a804fd59dcee39f00112495a62bd7401f1c9518"
+      },
+      "models": {
+        "gpt-5.4-mini": {
+          "name": "gpt-5.4-mini",
+          "{\"low\":{},\"medium\":{},\"high\":{},\"xhigh\":{}}": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "gpt-5.5": {
+          "name": "gpt-5.5",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "gpt-5.4": {
+          "name": "gpt-5.4",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        }
+      }
+    },
+    "suxi-claude": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://new.suxi.ai/v1",
+        "apiKey": "sk-w2lXuNO5zEP5ErYjHS0J71MnUPhApNMtixiFH5iL6VjN1wDe",
+        "setCacheKey": true
+      },
+      "models": {
+        "claude-opus-4-7": {
+          "name": "claude-opus-4-7",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        }
+      }
+    },
+    "timicc": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://timicc.com/v1",
+        "apiKey": "sk-ac49f7c4a1fc1f88903cac771376239636d74868ebe3ce3374338ed118899163"
+      },
+      "models": {
+        "gpt-5.4": {
+          "name": "gpt-5.4",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "gpt-5.4-mini": {
+          "name": "gpt-5.4-mini",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "gpt-5.5": {
+          "name": "gpt-5.5",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        }
+      }
+    },
+    "deepseek": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://api.deepseek.com/v1",
+        "apiKey": "sk-d4a4e1f857c043fc91b7877446df8002",
+        "setCacheKey": true
+      },
+      "models": {
+        "deepseek-v4-flash": {
+          "name": "deepseek-v4-flash",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "deepseek-v4-pro": {
+          "name": "deepseek-v4-pro",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    },
+    "aiapi": {
+      "npm": "@ai-sdk/openai",
+      "options": {
+        "baseURL": "https://aiapi.world/v1",
+        "apiKey": "sk-7luv8lyi097HcOBxA7s4wt9kOLiwVUCqGJ0YayXRl0mJeypq",
+        "setCacheKey": true
+      },
+      "models": {
+        "MiniMax-M2.7-highspeed": {
+          "name": "MiniMax-M2.7-highspeed",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "deepseek-v4-pro": {
+          "name": "deepseek-v4-pro",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "mimo-v2-pro": {
+          "name": "mimo-v2-pro",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "glm-5.1": {
+          "name": "glm-5.1",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        },
+        "qwen3.6-plus": {
+          "name": "qwen3.6-plus",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          },
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          }
+        },
+        "kimi-k2.6": {
+          "name": "kimi-k2.6",
+          "variants": {
+            "low": {},
+            "medium": {},
+            "high": {},
+            "xhigh": {}
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "image",
+              "pdf",
+              "video",
+              "audio"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
